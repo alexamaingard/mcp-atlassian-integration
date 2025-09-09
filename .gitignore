@@ -1,0 +1,6 @@
+.env
+venv/
+.vscode/
+.python-version
+INSTRUCTIONS.md
+pyenv-temp.sh
